@@ -171,8 +171,4 @@ Content-Type: application/json
 
 Contributions are welcome! Please open an issue first to discuss what you'd like to change.
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add some feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
+Uriel.
